@@ -2,7 +2,7 @@
   "schema_version": 1,
   "upstream": {
     "repository": "MetaCubeX/meta-rules-dat",
-    "commit": "87817e7477e76c6f6ce55a6ea29c44ac0279fc1c"
+    "commit": "113ba83fab9e7ac20a4ea7608764270ec7baa662"
   },
   "counts": {
     "microsoft": 758,
@@ -15,9 +15,9 @@
     "steam": 61
   },
   "input_sha256": {
-    "microsoft": "b2b4fcc35c998f785afea8e10f1475aa9fcde94c86b0d3f17e552b08f16e38c7",
+    "microsoft": "691b985019c7845ff346153cf5e707fc61e10f309e0ff5d77f0c3793bff1981d",
     "paypal": "3b13b6dfcb94d207c474bf7ae4ee754d13aabac93f649e8e07bd3a6df8b785c3",
-    "google": "a568269f8f132227d2c2667ca9a38a827d37e0855e636945ffde24e38b44fc55",
+    "google": "e8d16a277b281a15059114b4a039b17ce3ff10f988121677e2b892584d0012a9",
     "github": "d13336c90dca1e73ab42da19c865e2e7f116d5288d061bc1bf9597fbc411d623",
     "youtube": "ec32854438b8ad4e2f2f2ee0d578834c667f1d0cec4c82357e34629452d2fc5d",
     "netflix": "8df5a09035034ed72169f566ccc08779f30cebc2bf47681bf512fceef1296a68",
@@ -28,7 +28,7 @@
     "microsoft.yaml": "b75eb3e0e32307b80df2e659989d96ee0cf11e92d76e7eea09d86f8313c09b19",
     "steam.yaml": "4aa480f1da0914dbc69fb51aceb820c3eb4e56e6058ed3d15cad2b25bbfc40c5",
     "youtube.yaml": "a69839d2998ffa48f1d98355bcf4392372f343fc997f1e8e05f1f295ff0132f4",
-    "NOTICE.md": "2d62006a1a90351f24b63a46dcc88d23af64fdce6247ee6a760301704b9fef79",
+    "NOTICE.md": "257484188cd31efadeb6d149a6275ad105325565614e4629ec998c04d8565b4b",
     "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
     "steam.list": "cedce81e4540d1dda9d11c90f3d65d5b8b505b98bd2f4221b95480056950079e",
     "netflix.yaml": "1afc79701c3f817928021a8d88770659d58814a6af40c9c3867f39e44c73a294",
@@ -44,5 +44,5 @@
     "telegram.list": "a1a39e45b89ce8da3def2ed862bdeef0fa67acb9ca50ea3cb017b9a2dd4623d8",
     "paypal.list": "7a1343cf94d90a02cb95088092e9b96009074c5c24ff51b01d695e035093a23b"
   },
-  "content_digest": "68c0ee0139c11a0b447c6cfc4643cb49e5992c8dee8816c743888f5af4345081"
+  "content_digest": "5cc16c59c25fa72c52a43e02dd70ed933d1ba1a6133ebcd126a7fc8db97fcf61"
 }
