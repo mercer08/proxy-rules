@@ -2,7 +2,7 @@
   "schema_version": 1,
   "upstream": {
     "repository": "MetaCubeX/meta-rules-dat",
-    "commit": "113ba83fab9e7ac20a4ea7608764270ec7baa662"
+    "commit": "7f884e9a477d37cc3b913c72d71ad0e29da674d7"
   },
   "counts": {
     "microsoft": 758,
@@ -15,9 +15,9 @@
     "steam": 61
   },
   "input_sha256": {
-    "microsoft": "691b985019c7845ff346153cf5e707fc61e10f309e0ff5d77f0c3793bff1981d",
+    "microsoft": "4aa16615386797bcbf8c7461acc3949fcfe9bdbeb6977456811b829881a70b6c",
     "paypal": "3b13b6dfcb94d207c474bf7ae4ee754d13aabac93f649e8e07bd3a6df8b785c3",
-    "google": "e8d16a277b281a15059114b4a039b17ce3ff10f988121677e2b892584d0012a9",
+    "google": "ebd491de978b15cc53a2270233b32a1d5a0abf6da4b0588eaa0321e193b0e736",
     "github": "d13336c90dca1e73ab42da19c865e2e7f116d5288d061bc1bf9597fbc411d623",
     "youtube": "ec32854438b8ad4e2f2f2ee0d578834c667f1d0cec4c82357e34629452d2fc5d",
     "netflix": "8df5a09035034ed72169f566ccc08779f30cebc2bf47681bf512fceef1296a68",
@@ -28,7 +28,7 @@
     "microsoft.yaml": "b75eb3e0e32307b80df2e659989d96ee0cf11e92d76e7eea09d86f8313c09b19",
     "steam.yaml": "4aa480f1da0914dbc69fb51aceb820c3eb4e56e6058ed3d15cad2b25bbfc40c5",
     "youtube.yaml": "a69839d2998ffa48f1d98355bcf4392372f343fc997f1e8e05f1f295ff0132f4",
-    "NOTICE.md": "257484188cd31efadeb6d149a6275ad105325565614e4629ec998c04d8565b4b",
+    "NOTICE.md": "85b3efe567a12fe97274f34354f47ef7a0ecde2a0ca5641eeac898e3aea14b43",
     "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
     "steam.list": "cedce81e4540d1dda9d11c90f3d65d5b8b505b98bd2f4221b95480056950079e",
     "netflix.yaml": "1afc79701c3f817928021a8d88770659d58814a6af40c9c3867f39e44c73a294",
@@ -44,5 +44,5 @@
     "telegram.list": "a1a39e45b89ce8da3def2ed862bdeef0fa67acb9ca50ea3cb017b9a2dd4623d8",
     "paypal.list": "7a1343cf94d90a02cb95088092e9b96009074c5c24ff51b01d695e035093a23b"
   },
-  "content_digest": "5cc16c59c25fa72c52a43e02dd70ed933d1ba1a6133ebcd126a7fc8db97fcf61"
+  "content_digest": "1728753df63cff67eebd545327979f6ef6d9d8264c0d7cd1847834c8bc89a084"
 }
