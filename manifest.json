@@ -2,7 +2,7 @@
   "schema_version": 1,
   "upstream": {
     "repository": "MetaCubeX/meta-rules-dat",
-    "commit": "59a27ca9d64050847ac56c25456c8594c549e882"
+    "commit": "f7d4039bdf0e2f62242dbf6822330e3c05f77df5"
   },
   "counts": {
     "microsoft": 714,
@@ -25,7 +25,7 @@
     "steam": "2fe59200f89191135df554e35e22ad0aae165cad1984372dc494a13556085700"
   },
   "sha256": {
-    "NOTICE.md": "66c63a08521ec6705a8fa54713446538a78dd7db2b4a253c2dd183b597f9045a",
+    "NOTICE.md": "d1909bc221e614c6bd115dd85daa022334525f2eab76c521cc47c2e7a07c62fa",
     "google.list": "0e7ac9489864d57e98a0b388e73bfb40da4dede7d2633caeba822d840d341fb1",
     "netflix.list": "3de90a5741f543406544a82c3aa4b3f2b0f59f3dcdd20b997d15f6b408d6d8fd",
     "paypal.list": "7a1343cf94d90a02cb95088092e9b96009074c5c24ff51b01d695e035093a23b",
@@ -44,5 +44,5 @@
     "youtube.list": "06087c45411476e66e9fed91d02ae4c54da07d855443e3f2a6a503bf1920675b",
     "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
   },
-  "content_digest": "37043bac62e69695f0883d357e09225df8364a8914635573cb71cb110ae74e6f"
+  "content_digest": "dc5abd6c6f12cd8ebc614ae1fc779ad17b5c3d8fea2f132d1b1305b202b32cd0"
 }

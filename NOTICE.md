@@ -1,3 +1,3 @@
 Domain categories from MetaCubeX/meta-rules-dat, GPL-3.0.
 https://github.com/MetaCubeX/meta-rules-dat
-Upstream commit: 59a27ca9d64050847ac56c25456c8594c549e882
+Upstream commit: f7d4039bdf0e2f62242dbf6822330e3c05f77df5
