@@ -2,7 +2,7 @@
   "schema_version": 1,
   "upstream": {
     "repository": "MetaCubeX/meta-rules-dat",
-    "commit": "f7d4039bdf0e2f62242dbf6822330e3c05f77df5"
+    "commit": "5eb241fc01bb0fcccf8e0d317b7287b534b62309"
   },
   "counts": {
     "microsoft": 714,
@@ -25,24 +25,24 @@
     "steam": "2fe59200f89191135df554e35e22ad0aae165cad1984372dc494a13556085700"
   },
   "sha256": {
-    "NOTICE.md": "d1909bc221e614c6bd115dd85daa022334525f2eab76c521cc47c2e7a07c62fa",
-    "google.list": "0e7ac9489864d57e98a0b388e73bfb40da4dede7d2633caeba822d840d341fb1",
-    "netflix.list": "3de90a5741f543406544a82c3aa4b3f2b0f59f3dcdd20b997d15f6b408d6d8fd",
-    "paypal.list": "7a1343cf94d90a02cb95088092e9b96009074c5c24ff51b01d695e035093a23b",
-    "telegram.list": "61ee56bff7570ed436157d6a56981b0e2947acd66d38efc3dc5152a6c6090b53",
-    "steam.yaml": "4aa480f1da0914dbc69fb51aceb820c3eb4e56e6058ed3d15cad2b25bbfc40c5",
-    "steam.list": "cedce81e4540d1dda9d11c90f3d65d5b8b505b98bd2f4221b95480056950079e",
-    "youtube.yaml": "fe3ebe6a6c25fb267da5d9c1f9e12f5b4a9ce848a0a3b3ca85d9af619ea7ea87",
-    "netflix.yaml": "1afc79701c3f817928021a8d88770659d58814a6af40c9c3867f39e44c73a294",
-    "microsoft.list": "ae86e7919f9897abc851374ee6d0661271ac5dd94ec36142a3d2bc61e300ba1a",
-    "github.list": "045eaf1e962fd5f55b97949aac3c95e69e6e1e7b74171b9a846503ddee2e7d68",
-    "github.yaml": "5f5e21a5afc2365cc0052f8727306475c399467e0fe657698d050bb637d18058",
-    "telegram.yaml": "8629bf51c038ed3c99b47a92f893d7abceb2f9294e6e3d462e2a6fdf482fe5e5",
     "microsoft.yaml": "5984e5b463340de4da0598a663e952295bc5a7f4246b7374938bea72594c65f2",
-    "google.yaml": "13fb69d2bb90b7e645106639fa3dd8ae7040f991ca10d4b3af88b3e277cc2c4c",
+    "steam.list": "cedce81e4540d1dda9d11c90f3d65d5b8b505b98bd2f4221b95480056950079e",
+    "NOTICE.md": "642f09fe0564eac1506fd768cc7a9ca48257a67a98d9c70d375522982a89119c",
     "paypal.yaml": "193d738a17871d2d6a8053c59fd91e6bc639ede219d99d59b520c4ca2de68efb",
     "youtube.list": "06087c45411476e66e9fed91d02ae4c54da07d855443e3f2a6a503bf1920675b",
-    "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    "google.list": "0e7ac9489864d57e98a0b388e73bfb40da4dede7d2633caeba822d840d341fb1",
+    "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "microsoft.list": "ae86e7919f9897abc851374ee6d0661271ac5dd94ec36142a3d2bc61e300ba1a",
+    "google.yaml": "13fb69d2bb90b7e645106639fa3dd8ae7040f991ca10d4b3af88b3e277cc2c4c",
+    "netflix.list": "3de90a5741f543406544a82c3aa4b3f2b0f59f3dcdd20b997d15f6b408d6d8fd",
+    "steam.yaml": "4aa480f1da0914dbc69fb51aceb820c3eb4e56e6058ed3d15cad2b25bbfc40c5",
+    "paypal.list": "7a1343cf94d90a02cb95088092e9b96009074c5c24ff51b01d695e035093a23b",
+    "netflix.yaml": "1afc79701c3f817928021a8d88770659d58814a6af40c9c3867f39e44c73a294",
+    "github.yaml": "5f5e21a5afc2365cc0052f8727306475c399467e0fe657698d050bb637d18058",
+    "youtube.yaml": "fe3ebe6a6c25fb267da5d9c1f9e12f5b4a9ce848a0a3b3ca85d9af619ea7ea87",
+    "telegram.yaml": "8629bf51c038ed3c99b47a92f893d7abceb2f9294e6e3d462e2a6fdf482fe5e5",
+    "telegram.list": "61ee56bff7570ed436157d6a56981b0e2947acd66d38efc3dc5152a6c6090b53",
+    "github.list": "045eaf1e962fd5f55b97949aac3c95e69e6e1e7b74171b9a846503ddee2e7d68"
   },
-  "content_digest": "dc5abd6c6f12cd8ebc614ae1fc779ad17b5c3d8fea2f132d1b1305b202b32cd0"
+  "content_digest": "9b8e091e27c58d3c29d39900714308b1d3a0cb56394b823614ab0da32c5c9fbb"
 }
