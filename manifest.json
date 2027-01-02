@@ -1,6 +1,6 @@
 {
   "advertising_enabled_by_default": false,
-  "content_digest": "f42f85fa71dc60163ab2967eab6c514f770f6dfd5de6aff36a02feb81141daca",
+  "content_digest": "86f12c1033b184f4d26a2f280b258081e8562681b5e94ac4feab74ab62ee7b5d",
   "counts": {
     "ai": 257,
     "apple": 218,
@@ -9,7 +9,7 @@
     "lan": 28,
     "private": 132,
     "proxy": 26847,
-    "reject": 222902,
+    "reject": 223271,
     "telegram": 12
   },
   "custom_counts": {
@@ -28,7 +28,7 @@
     "lancidr.txt": "632b1022de09ee4829bdb3271a3d843c913b844e90596376669124d0cdbad55a",
     "private.txt": "cf90beec68da49318d2c94b5ccf1cc68b12dad979cc0bbec3ba5afb0b16ebd3a",
     "proxy.txt": "c67a98ccde1f07c18000d43eb245a431a94bb2fd18efb21a36b87a56ea57144d",
-    "reject.txt": "b132456c6d5933447a73616c3e10ddcc512fc58153e7eeaca1bb675a61769021",
+    "reject.txt": "f7f307702d990d81502a3e5acede7b39010661c3f462537cb3e249bc75e54909",
     "telegramcidr.txt": "4672b9e1e3eb181c453c4d391b54acebd34a2818ec64befc76c0d7e7283693c0"
   },
   "ip_families": {
@@ -61,7 +61,7 @@
     "loon/lan.list": "30759e1d538deb7d57aa9f0e0dec73e7ba54db1c2e5f698df90156cdffd49772",
     "loon/private.list": "c3312f88ede9efdce9d3d537079fd3aed69e96e961ebe1a89fd25a7a75f824da",
     "loon/proxy.list": "e4b021ea6647bf5f7ad78af34a075cc35333ed9a4744ad41aec0bbd2b53d1b62",
-    "loon/reject.list": "726df1a1c9c06f259b0cf863d9cbbd76b692c26766dac28f03461ac33ab41a34",
+    "loon/reject.list": "caaf6bd229321b504c6666b8a580d9a5696d464d45af1c20a162e6d54fc70186",
     "loon/rules-ads.conf": "9ba7d677cc408dfb710b0238cd3bf5aaaaa2e87820d7e9a75af824d51f09a7f0",
     "loon/rules.conf": "ce8954e23caebbe52241114966e6196e369ce29b153cf6c0800b7497447fd139",
     "loon/telegram.list": "d331ac1fac619df933a563115a00998fbe15ef83c0b526a2794c49482fb02417",
@@ -77,7 +77,7 @@
     "mihomo/lan.yaml": "13fde1fcd1b4654e4b8a2171316c4f2f6905531457c792e553c0be08f76bcac9",
     "mihomo/private.yaml": "cf90beec68da49318d2c94b5ccf1cc68b12dad979cc0bbec3ba5afb0b16ebd3a",
     "mihomo/proxy.yaml": "68345df00e380909dba0b1db594ccc356493e6306b09b5156588a77b8d0939dc",
-    "mihomo/reject.yaml": "b132456c6d5933447a73616c3e10ddcc512fc58153e7eeaca1bb675a61769021",
+    "mihomo/reject.yaml": "f7f307702d990d81502a3e5acede7b39010661c3f462537cb3e249bc75e54909",
     "mihomo/rules-ads.yaml": "983e8d10d6fa6533d9028b3e0e85782ce3d03ded7d1ac4050c6a82476ad02bf9",
     "mihomo/rules.yaml": "cd78bdfd4fa4b9b743ce36c17bba2584809c746b9c2ea37da1860b33f390707e",
     "mihomo/telegram.yaml": "8468e572889c5d55e7dbf398b2666f0237d5a327d6e4b51352a76f6f26b25333",
@@ -93,7 +93,7 @@
     "shadowrocket/lan.list": "30759e1d538deb7d57aa9f0e0dec73e7ba54db1c2e5f698df90156cdffd49772",
     "shadowrocket/private.list": "c3312f88ede9efdce9d3d537079fd3aed69e96e961ebe1a89fd25a7a75f824da",
     "shadowrocket/proxy.list": "e4b021ea6647bf5f7ad78af34a075cc35333ed9a4744ad41aec0bbd2b53d1b62",
-    "shadowrocket/reject.list": "726df1a1c9c06f259b0cf863d9cbbd76b692c26766dac28f03461ac33ab41a34",
+    "shadowrocket/reject.list": "caaf6bd229321b504c6666b8a580d9a5696d464d45af1c20a162e6d54fc70186",
     "shadowrocket/rules-ads.conf": "b81a927e18bc2cc7990e03cb207884c637a6594c430a4b827f9ab108acc92d04",
     "shadowrocket/rules.conf": "d2109dca88952ed33c3aef5f2193ec28e036533ab125ecc920c3f3e183a69ec3",
     "shadowrocket/telegram.list": "d331ac1fac619df933a563115a00998fbe15ef83c0b526a2794c49482fb02417",
@@ -114,8 +114,8 @@
     "surge/private.list": "c3312f88ede9efdce9d3d537079fd3aed69e96e961ebe1a89fd25a7a75f824da",
     "surge/proxy.domainset": "646415f5b97c5a263a7c3e2b65775d011a57fbcc31bba3798a0b6cda871af27d",
     "surge/proxy.list": "e4b021ea6647bf5f7ad78af34a075cc35333ed9a4744ad41aec0bbd2b53d1b62",
-    "surge/reject.domainset": "e443d8ae0abdc82e5c2ee8f20cbdabf65edd25caa6dca3ccf246d1f1fb181207",
-    "surge/reject.list": "726df1a1c9c06f259b0cf863d9cbbd76b692c26766dac28f03461ac33ab41a34",
+    "surge/reject.domainset": "ee083027dd4094cd42341f566986ac6c3dca655c85bb66232807521a12b77b04",
+    "surge/reject.list": "caaf6bd229321b504c6666b8a580d9a5696d464d45af1c20a162e6d54fc70186",
     "surge/rules-ads.conf": "271d1a54ada6bcc6cf7a1cb425a74397fd1f650f92f2d653f4c13623b475547b",
     "surge/rules.conf": "603439e17b9d1577dbf99a2c516f5d585fbe756bc7f14e513ad73996be26d964",
     "surge/telegram.list": "d331ac1fac619df933a563115a00998fbe15ef83c0b526a2794c49482fb02417",
@@ -124,53 +124,53 @@
   "source_upstreams": {
     "ai": {
       "branch": "meta",
-      "commit": "f7d4039bdf0e2f62242dbf6822330e3c05f77df5",
+      "commit": "5eb241fc01bb0fcccf8e0d317b7287b534b62309",
       "repository": "MetaCubeX/meta-rules-dat"
     },
     "apple": {
       "branch": "release",
-      "commit": "a893f65ecee1e57651bbabe38aaff1ae9a75ec74",
+      "commit": "e47c4cf71833773eae64e7d03b15658f79293109",
       "repository": "Loyalsoldier/clash-rules"
     },
     "cn": {
       "branch": "release",
-      "commit": "a893f65ecee1e57651bbabe38aaff1ae9a75ec74",
+      "commit": "e47c4cf71833773eae64e7d03b15658f79293109",
       "repository": "Loyalsoldier/clash-rules"
     },
     "direct": {
       "branch": "release",
-      "commit": "a893f65ecee1e57651bbabe38aaff1ae9a75ec74",
+      "commit": "e47c4cf71833773eae64e7d03b15658f79293109",
       "repository": "Loyalsoldier/clash-rules"
     },
     "lan": {
       "branch": "release",
-      "commit": "a893f65ecee1e57651bbabe38aaff1ae9a75ec74",
+      "commit": "e47c4cf71833773eae64e7d03b15658f79293109",
       "repository": "Loyalsoldier/clash-rules"
     },
     "private": {
       "branch": "release",
-      "commit": "a893f65ecee1e57651bbabe38aaff1ae9a75ec74",
+      "commit": "e47c4cf71833773eae64e7d03b15658f79293109",
       "repository": "Loyalsoldier/clash-rules"
     },
     "proxy": {
       "branch": "release",
-      "commit": "a893f65ecee1e57651bbabe38aaff1ae9a75ec74",
+      "commit": "e47c4cf71833773eae64e7d03b15658f79293109",
       "repository": "Loyalsoldier/clash-rules"
     },
     "reject": {
       "branch": "release",
-      "commit": "a893f65ecee1e57651bbabe38aaff1ae9a75ec74",
+      "commit": "e47c4cf71833773eae64e7d03b15658f79293109",
       "repository": "Loyalsoldier/clash-rules"
     },
     "telegram": {
       "branch": "release",
-      "commit": "a893f65ecee1e57651bbabe38aaff1ae9a75ec74",
+      "commit": "e47c4cf71833773eae64e7d03b15658f79293109",
       "repository": "Loyalsoldier/clash-rules"
     }
   },
   "upstream": {
     "branch": "release",
-    "commit": "a893f65ecee1e57651bbabe38aaff1ae9a75ec74",
+    "commit": "e47c4cf71833773eae64e7d03b15658f79293109",
     "repository": "Loyalsoldier/clash-rules"
   }
 }
